@@ -86,4 +86,20 @@ footer {
     .hero h2 {
         font-size: 25px;
     }
+    /* Accessibility improvements */
+    a:focus
+    button:focus {
+        outline: 3px solid #f4a261;
+        outline-offsetL 4px;
+    }
+
+    button:focus:not(:focus-visible) {
+        outline: none;
+    }
+
+    button:focus-visible {
+        outline: 3px solid #f4a261;
+        outline-offset:4px
+    }
+                                      
 }
